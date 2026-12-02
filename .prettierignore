@@ -1,0 +1,24 @@
+
+# Environment files
+.env
+*.env
+.env.*
+
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+build/
+out/
+
+# Test coverage
+coverage/
+
+# Minified files
+*.min.js
+
+# Lock files
+pnpm-lock.yaml
+package-lock.json
+
